@@ -1,0 +1,16 @@
+{
+  "entrenado_en": "2026-08-20T19:00:04",
+  "corpus": "Restaurant_Reviews.tsv",
+  "n_documentos": 996,
+  "n_train": 796,
+  "n_test": 200,
+  "modelo": "MultinomialNB",
+  "tamano_vocabulario": 661,
+  "accuracy_test": 0.775,
+  "f1_test": 0.7867,
+  "params": {
+    "memory": "None",
+    "steps": "[('vectorizacion', TfidfVectorizer(min_df=2, ngram_range=(1, 2),\n                preprocessor=<functools._lru_cache_wrapper object at 0x000001B0A8F0EDA0>,\n                sublinear_tf=True)), ('modelado', MultinomialNB())]",
+    "verbose": "False"
+  }
+}

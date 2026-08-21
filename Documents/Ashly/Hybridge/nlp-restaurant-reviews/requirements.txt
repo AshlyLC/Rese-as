@@ -1,0 +1,11 @@
+spacy==3.8.2
+scikit-learn==1.5.2
+pandas==2.2.3
+joblib==1.4.2
+
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+pydantic==2.10.3
+
+# El modelo de lenguaje se instala aparte (no es un paquete de PyPI normal):
+#   python -m spacy download en_core_web_sm
